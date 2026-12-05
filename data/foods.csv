@@ -1,0 +1,68 @@
+name,serving,kcal,protein,carbs,fat
+Apple (medium),1 apple (182 g),95,0.5,25,0.3
+Banana (medium),1 banana (118 g),105,1.3,27,0.4
+Orange (medium),1 orange (131 g),62,1.2,15.4,0.2
+Strawberries,1 cup (152 g),49,1,11.7,0.5
+Blueberries,1 cup (148 g),84,1.1,21.4,0.5
+Grapes,1 cup (151 g),104,1.1,27.3,0.2
+Avocado,1/2 avocado (100 g),160,2,8.5,14.7
+Broccoli (cooked),1 cup (156 g),55,3.7,11.2,0.6
+Spinach (raw),1 cup (30 g),7,0.9,1.1,0.1
+Carrots (raw),1 medium (61 g),25,0.6,5.8,0.1
+Sweet potato (baked),1 medium (114 g),103,2.3,23.6,0.2
+Potato (baked),1 medium (173 g),161,4.3,36.6,0.2
+Mixed salad greens,2 cups (85 g),15,1.2,2.9,0.2
+Onion (raw),1/2 cup chopped (80 g),32,0.9,7.5,0.1
+Tomato (raw),1 medium (123 g),22,1.1,4.8,0.2
+White rice (cooked),1 cup (158 g),205,4.3,44.5,0.4
+Brown rice (cooked),1 cup (195 g),216,5,44.8,1.8
+Pasta (cooked),1 cup (140 g),221,8.1,43.2,1.3
+Oatmeal (cooked),1 cup (234 g),166,5.9,28.1,3.6
+Whole wheat bread,1 slice (32 g),82,4,13.8,1.1
+White bread,1 slice (25 g),67,1.9,12.7,0.8
+Bagel (plain),1 bagel (105 g),289,11,56,1.7
+Flour tortilla,1 tortilla (45 g),140,3.7,23.6,3.5
+Granola,1/2 cup (61 g),299,9,32.5,14.7
+Corn flakes cereal,1 cup (28 g),101,1.9,24.3,0.1
+Chicken breast (grilled),3 oz (85 g),140,26.4,0,3
+Chicken thigh (roasted),3 oz (85 g),179,21.6,0,9.6
+Ground beef 85% lean (cooked),3 oz (85 g),213,22,0,13.1
+Ground turkey 93% lean (cooked),3 oz (85 g),181,23.3,0,10
+Salmon (baked),3 oz (85 g),175,18.8,0,10.5
+Tuna (canned in water),3 oz (85 g),73,16.5,0,0.8
+Shrimp (cooked),3 oz (85 g),84,20.4,0.2,0.2
+Egg (large),1 egg (50 g),72,6.3,0.4,4.8
+Egg whites,1/2 cup (122 g),63,13.2,0.9,0.2
+Tofu (firm),1/2 cup (126 g),181,21.8,3.5,11
+Black beans (cooked),1/2 cup (86 g),114,7.6,20.4,0.5
+Kidney beans (canned),1/2 cup (128 g),109,7.4,19.8,0.8
+Lentils (cooked),1/2 cup (99 g),115,8.9,19.9,0.4
+Greek yogurt (plain nonfat),1 container (170 g),100,17.3,6.1,0.7
+Milk (2%),1 cup (244 ml),122,8.1,11.7,4.8
+Milk (whole),1 cup (244 ml),149,7.7,11.7,7.9
+Oat milk,1 cup (240 ml),120,3,16,5
+Cheddar cheese,1 oz (28 g),114,7,0.4,9.4
+Mozzarella (part skim),1 oz (28 g),72,6.9,0.8,4.5
+Cottage cheese (2%),1/2 cup (113 g),92,11.8,5.4,2.5
+Butter,1 tbsp (14 g),102,0.1,0,11.5
+Olive oil,1 tbsp (14 g),119,0,0,13.5
+Peanut butter,2 tbsp (32 g),191,7.1,7.1,16.4
+Almonds,1 oz (28 g),164,6,6.1,14.2
+Whey protein powder,1 scoop (30 g),120,24,3,1.5
+Protein bar,1 bar (60 g),210,20,22,7
+Pepperoni pizza,1 slice (107 g),298,13,34,12
+Cheeseburger (fast food),1 burger (113 g),303,15,33,12
+French fries (medium),1 serving (117 g),365,4,48,17
+Chicken burrito,1 burrito (300 g),580,30,62,22
+Caesar salad with chicken,1 bowl (300 g),390,30,14,24
+Turkey sandwich,1 sandwich (200 g),320,22,36,9
+Pumpkin muffin,1 muffin (113 g),420,6,58,18
+Chocolate chip cookie,1 cookie (30 g),148,1.6,19.8,7.3
+Potato chips,1 oz (28 g),152,1.8,15,9.8
+Dark chocolate (70-85%),1 oz (28 g),170,2.2,13,12.1
+Coffee (black),1 cup (240 ml),2,0.3,0,0
+Latte (2% milk),16 fl oz (473 ml),190,13,18,7
+Orange juice,1 cup (248 ml),112,1.7,25.8,0.5
+Soda (cola),12 fl oz (355 ml),140,0,39,0
+Sports drink,20 fl oz (591 ml),140,0,36,0
+Beer (regular),12 fl oz (355 ml),153,1.6,12.6,0

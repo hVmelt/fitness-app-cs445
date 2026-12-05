@@ -54,9 +54,13 @@ class GoalService:
         errors = self.validate(req)
         if errors:
             raise ValidationError(errors)
+        _, result = self.calculate(profile, req)
+        self.saved[user_id] = result
+        return result
+
+    def calculate(self, profile: Profile, req: GoalRequest) -> tuple[int, calc.GoalResult]:
+        """Maintenance calories plus the capped/floored daily goal for an already-valid request."""
         bmr = calc.bmr(profile.weight_kg, profile.height_cm, profile.age, profile.sex)
         maint = calc.maintenance(bmr, req.workouts_per_week)
         lb_change = req.target_weight_lb - profile.weight_kg * LB_PER_KG
-        result = calc.daily_goal(maint, lb_change, (req.target_date - self.today).days)
-        self.saved[user_id] = result
-        return result
+        return maint, calc.daily_goal(maint, lb_change, (req.target_date - self.today).days)

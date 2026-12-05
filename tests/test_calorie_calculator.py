@@ -73,3 +73,12 @@ def test_loss_within_limits_uses_formula_unchanged():
     # Assert
     assert result.daily_kcal == 1500
     assert not result.cap_applied and not result.floor_applied
+
+
+def test_exercise_kcal_is_met_times_kg_times_hours():
+    # Arrange: MET 8.3 running, 74.8 kg, 30 minutes
+    met, kg, minutes = 8.3, 74.8, 30
+    # Act
+    burned = calc.exercise_kcal(met, kg, minutes)
+    # Assert
+    assert burned == 310

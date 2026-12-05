@@ -57,3 +57,18 @@ def daily_goal(maintenance_kcal: int, lb_change: float, days: int) -> GoalResult
     if goal < MIN_DAILY_KCAL:  # B3: below the floor
         return GoalResult(MIN_DAILY_KCAL, cap_applied, safe_days, floor_applied=True)
     return GoalResult(goal, cap_applied, safe_days)  # B4: loss within limits
+
+
+def macro_kcal(protein_g: float, carbs_g: float, fat_g: float) -> float:
+    """FR-13: 4 kcal per gram of protein or carbs, 9 per gram of fat."""
+    return 4 * protein_g + 4 * carbs_g + 9 * fat_g
+
+
+def exercise_kcal(met: float, weight_kg: float, minutes: float) -> int:
+    """FR-17: MET x body weight (kg) x hours, rounded to the nearest whole kcal."""
+    return round(met * weight_kg * minutes / 60)
+
+
+def remaining(goal_kcal: int, eaten_kcal: float) -> int:
+    """FR-18: remaining = goal - eaten. Burned calories are shown but not added back."""
+    return round(goal_kcal - eaten_kcal)

@@ -1,0 +1,27 @@
+name,met
+Walking (3 mph),3.5
+Walking (brisk 4 mph),5.0
+Hiking,6.0
+Running (5 mph),8.3
+Running (6 mph),9.8
+Running (7.5 mph),11.5
+Treadmill jogging,7.0
+Cycling (leisure),4.0
+Cycling (moderate 12-14 mph),8.0
+Stationary bike (moderate),6.8
+Elliptical trainer,5.0
+Rowing machine (moderate),7.0
+Stair climber,9.0
+Swimming (laps moderate),5.8
+Jump rope,11.0
+Weight lifting (moderate),3.5
+Weight lifting (vigorous),6.0
+Circuit training,8.0
+HIIT,8.0
+Yoga,2.5
+Pilates,3.0
+Basketball (game),6.5
+Soccer (casual),7.0
+Tennis (singles),8.0
+Dancing,5.0
+Standing work shift,2.5

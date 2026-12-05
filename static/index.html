@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fitness App</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar" id="topbar" hidden>
+    <a class="brand" href="#/">Fitness App</a>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Dark mode">
+        <svg id="theme-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="text-btn" id="logout" type="button">Log out</button>
+    </div>
+  </header>
+
+  <nav class="tabbar" id="tabbar" hidden aria-label="Main">
+    <a href="#/" data-tab="today">Today</a>
+    <a href="#/log" data-tab="log">Log</a>
+    <a href="#/recipes" data-tab="recipes">Recipes</a>
+    <a href="#/history" data-tab="history">History</a>
+    <a href="#/goal" data-tab="goal">Goal</a>
+  </nav>
+
+  <main id="view" tabindex="-1"></main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
