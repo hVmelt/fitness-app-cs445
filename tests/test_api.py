@@ -286,4 +286,4 @@ def test_history_window_is_30_days(user, days_ago, status):
 
 def test_index_page_is_served(client):
     r = client.get("/")
-    assert r.status_code == 200 and b"Fitness App" in r.data
+    assert r.status_code == 200 and b"OnPace" in r.data

@@ -1,6 +1,6 @@
-# Fitness App
+# OnPace
 
-A diet and fitness web app that helps users reach a target weight by a chosen date without losing weight unsafely. CS445 Software Engineering team project, Southeast Missouri State University.
+OnPace is a diet and fitness web app that helps users reach a target weight by a chosen date without losing weight unsafely. CS445 Software Engineering team project, Southeast Missouri State University.
 
 ## Team Members
 

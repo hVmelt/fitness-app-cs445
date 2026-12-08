@@ -1,4 +1,4 @@
-/* Fitness App front end: a small single-page app that talks to the Flask REST API. */
+/* OnPace front end: a small single-page app that talks to the Flask REST API. */
 "use strict";
 
 const LB_PER_KG = 2.20462;
